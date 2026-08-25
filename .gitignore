@@ -1,0 +1,33 @@
+# Restricted source and derived participant-level data
+data/
+*.dta
+*.sav
+*.sas7bdat
+*.xpt
+*.rds
+*.RData
+*.rdata
+*.parquet
+*.feather
+*.zip
+*.rar
+*.7z
+
+# Local outputs and caches
+analysis/output/00_*
+analysis/output/01_*
+analysis/output/02_*
+analysis/output/03_*
+analysis/output/04_*
+analysis/output/05_*
+analysis/output/06_*
+!analysis/output/01_final_cohort_flow.csv
+!analysis/output/02_frozen_exposure_cutpoints.csv
+!analysis/output/03_primary_fit_diagnostics.csv
+!analysis/output/03_primary_pooled_models.csv
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.log
+
