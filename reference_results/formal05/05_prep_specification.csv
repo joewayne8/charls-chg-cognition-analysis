@@ -1,0 +1,3 @@
+"marker","phase","participant_wide_before_long_imputation","targets_are_exactly_13_baseline_covariates","exposure_imputed","cognition_imputed","visit_state_or_history_imputed","death_or_impairment_imputed","eligibility_imputed","identifiers_used_as_predictors","automatic_protected_missing_indicators","response_missingness_encoded_in_state_history_trajectory","C_and_M_preserved_separately_in_person_period_spine","C_and_M_preserved_separately_in_imputation_trajectory","participant_rows_for_persistence"
+"CHG-WC","formal",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE
+"CHG-CVAI","formal",TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE

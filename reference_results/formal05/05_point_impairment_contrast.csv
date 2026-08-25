@@ -1,0 +1,3 @@
+"marker","phase","estimand","risk_z0","risk_z1","risk_difference_z1_minus_z0","risk_ratio_z1_over_z0","imputations_m"
+"CHG-WC","formal","2020 first-detected impairment",0.198645111813544,0.20305755035892,0.00441243854537618,1.02221267115557,30
+"CHG-CVAI","formal","2020 first-detected impairment",0.198657338770364,0.210264259374279,0.0116069206039149,1.05842684028568,30

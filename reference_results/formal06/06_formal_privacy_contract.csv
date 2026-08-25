@@ -1,0 +1,2 @@
+"phase","output_prefix","participant_rows_written","participant_ids_written","participant_scores_written","community_labels_written","mapping_hash_written","aggregate_outputs_only","text_field_twelve_digit_token_scan_passed","numeric_field_identifier_header_scan_passed","numeric_field_role_scan_passed"
+"formal","06_formal_",FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE

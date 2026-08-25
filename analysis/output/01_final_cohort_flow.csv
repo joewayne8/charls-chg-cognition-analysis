@@ -1,0 +1,61 @@
+"cohort","marker","stage_code","stage","denominator_n","starting_n","excluded_at_stage_n","remaining_n","cumulative_excluded_n","reconciles"
+"Cohort A","CHG-WC","A0","Structural source/key integrity passed",11847,11847,0,11847,0,TRUE
+"Cohort A","CHG-WC","A1","2011 blood-anchor denominator",11847,11847,0,11847,0,TRUE
+"Cohort A","CHG-WC","A2a","Valid completed baseline age",11847,11847,290,11557,290,TRUE
+"Cohort A","CHG-WC","A2b","Baseline age at least 45 years",11847,11557,269,11288,559,TRUE
+"Cohort A","CHG-WC","A3","No explicit 2011 memory-related disease",11847,11288,156,11132,715,TRUE
+"Cohort A","CHG-WC","A4","Valid marker-specific 2011 exposure",11847,11132,2757,8375,3472,TRUE
+"Cohort A","CHG-WC","A5","Valid direct 2011 cognition and month",11847,8375,3159,5216,6631,TRUE
+"Cohort A","CHG-WC","A6","At least one valid later direct cognition and month",11847,5216,850,4366,7481,TRUE
+"Cohort B-continuous","CHG-WC","B0","Structural source/key integrity passed",11847,11847,0,11847,0,TRUE
+"Cohort B-continuous","CHG-WC","B1a","Valid completed baseline age",11847,11847,290,11557,290,TRUE
+"Cohort B-continuous","CHG-WC","B1b","Baseline age at least 45 years",11847,11557,269,11288,559,TRUE
+"Cohort B-continuous","CHG-WC","B1c","No explicit 2011 memory-related disease",11847,11288,156,11132,715,TRUE
+"Cohort B-continuous","CHG-WC","B2a","Linked 2015 blood anchor",11847,11132,3906,7226,4621,TRUE
+"Cohort B-continuous","CHG-WC","B2b","Positive 2011/12-2015 exposure interval",11847,7226,0,7226,4621,TRUE
+"Cohort B-continuous","CHG-WC","B2c","Known alive at the 2015 landmark",11847,7226,0,7226,4621,TRUE
+"Cohort B-continuous","CHG-WC","B3","Valid marker at both exposure visits and valid window metrics",11847,7226,2463,4763,7084,TRUE
+"Cohort B-continuous","CHG-WC","B4","Valid direct 2015 cognition and month",11847,4763,1868,2895,8952,TRUE
+"Cohort B-continuous","CHG-WC","B-C1","At least one valid 2018/2020 direct cognition and month",11847,2895,900,1995,9852,TRUE
+"Cohort B-event","CHG-WC","B0","Structural source/key integrity passed",11847,11847,0,11847,0,TRUE
+"Cohort B-event","CHG-WC","B1a","Valid completed baseline age",11847,11847,290,11557,290,TRUE
+"Cohort B-event","CHG-WC","B1b","Baseline age at least 45 years",11847,11557,269,11288,559,TRUE
+"Cohort B-event","CHG-WC","B1c","No explicit 2011 memory-related disease",11847,11288,156,11132,715,TRUE
+"Cohort B-event","CHG-WC","B2a","Linked 2015 blood anchor",11847,11132,3906,7226,4621,TRUE
+"Cohort B-event","CHG-WC","B2b","Positive 2011/12-2015 exposure interval",11847,7226,0,7226,4621,TRUE
+"Cohort B-event","CHG-WC","B2c","Known alive at the 2015 landmark",11847,7226,0,7226,4621,TRUE
+"Cohort B-event","CHG-WC","B3","Valid marker at both exposure visits and valid window metrics",11847,7226,2463,4763,7084,TRUE
+"Cohort B-event","CHG-WC","B4","Valid direct 2015 cognition and month",11847,4763,1868,2895,8952,TRUE
+"Cohort B-event","CHG-WC","B-E1a","Valid 2015 age/education frozen-cutoff classification",11847,2895,11,2884,8963,TRUE
+"Cohort B-event","CHG-WC","B-E1b","Nonimpaired at the 2015 landmark",11847,2884,507,2377,9470,TRUE
+"Cohort B-event","CHG-WC","B-E2","Entered competing-death follow-up classification",11847,2377,0,2377,9470,TRUE
+"Cohort A","CHG-CVAI","A0","Structural source/key integrity passed",11847,11847,0,11847,0,TRUE
+"Cohort A","CHG-CVAI","A1","2011 blood-anchor denominator",11847,11847,0,11847,0,TRUE
+"Cohort A","CHG-CVAI","A2a","Valid completed baseline age",11847,11847,290,11557,290,TRUE
+"Cohort A","CHG-CVAI","A2b","Baseline age at least 45 years",11847,11557,269,11288,559,TRUE
+"Cohort A","CHG-CVAI","A3","No explicit 2011 memory-related disease",11847,11288,156,11132,715,TRUE
+"Cohort A","CHG-CVAI","A4","Valid marker-specific 2011 exposure",11847,11132,2846,8286,3561,TRUE
+"Cohort A","CHG-CVAI","A5","Valid direct 2011 cognition and month",11847,8286,3112,5174,6673,TRUE
+"Cohort A","CHG-CVAI","A6","At least one valid later direct cognition and month",11847,5174,838,4336,7511,TRUE
+"Cohort B-continuous","CHG-CVAI","B0","Structural source/key integrity passed",11847,11847,0,11847,0,TRUE
+"Cohort B-continuous","CHG-CVAI","B1a","Valid completed baseline age",11847,11847,290,11557,290,TRUE
+"Cohort B-continuous","CHG-CVAI","B1b","Baseline age at least 45 years",11847,11557,269,11288,559,TRUE
+"Cohort B-continuous","CHG-CVAI","B1c","No explicit 2011 memory-related disease",11847,11288,156,11132,715,TRUE
+"Cohort B-continuous","CHG-CVAI","B2a","Linked 2015 blood anchor",11847,11132,3906,7226,4621,TRUE
+"Cohort B-continuous","CHG-CVAI","B2b","Positive 2011/12-2015 exposure interval",11847,7226,0,7226,4621,TRUE
+"Cohort B-continuous","CHG-CVAI","B2c","Known alive at the 2015 landmark",11847,7226,0,7226,4621,TRUE
+"Cohort B-continuous","CHG-CVAI","B3","Valid marker at both exposure visits and valid window metrics",11847,7226,2554,4672,7175,TRUE
+"Cohort B-continuous","CHG-CVAI","B4","Valid direct 2015 cognition and month",11847,4672,1829,2843,9004,TRUE
+"Cohort B-continuous","CHG-CVAI","B-C1","At least one valid 2018/2020 direct cognition and month",11847,2843,877,1966,9881,TRUE
+"Cohort B-event","CHG-CVAI","B0","Structural source/key integrity passed",11847,11847,0,11847,0,TRUE
+"Cohort B-event","CHG-CVAI","B1a","Valid completed baseline age",11847,11847,290,11557,290,TRUE
+"Cohort B-event","CHG-CVAI","B1b","Baseline age at least 45 years",11847,11557,269,11288,559,TRUE
+"Cohort B-event","CHG-CVAI","B1c","No explicit 2011 memory-related disease",11847,11288,156,11132,715,TRUE
+"Cohort B-event","CHG-CVAI","B2a","Linked 2015 blood anchor",11847,11132,3906,7226,4621,TRUE
+"Cohort B-event","CHG-CVAI","B2b","Positive 2011/12-2015 exposure interval",11847,7226,0,7226,4621,TRUE
+"Cohort B-event","CHG-CVAI","B2c","Known alive at the 2015 landmark",11847,7226,0,7226,4621,TRUE
+"Cohort B-event","CHG-CVAI","B3","Valid marker at both exposure visits and valid window metrics",11847,7226,2554,4672,7175,TRUE
+"Cohort B-event","CHG-CVAI","B4","Valid direct 2015 cognition and month",11847,4672,1829,2843,9004,TRUE
+"Cohort B-event","CHG-CVAI","B-E1a","Valid 2015 age/education frozen-cutoff classification",11847,2843,10,2833,9014,TRUE
+"Cohort B-event","CHG-CVAI","B-E1b","Nonimpaired at the 2015 landmark",11847,2833,494,2339,9508,TRUE
+"Cohort B-event","CHG-CVAI","B-E2","Entered competing-death follow-up classification",11847,2339,0,2339,9508,TRUE

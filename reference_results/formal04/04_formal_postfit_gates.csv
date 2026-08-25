@@ -1,0 +1,7 @@
+"gate","status","observed_rows","expected_rows"
+"assessable MICE chain statistics finite","passed",12,12
+"MICE completed with zero logged events","passed",2,2
+"selection probability models valid","passed",240,240
+"community mapping and cluster contracts valid","passed",240,240
+"all per-imputation GEE fits valid","passed",480,480
+"exactly sixteen marker-by-weight-by-inference pooled results","passed",16,16

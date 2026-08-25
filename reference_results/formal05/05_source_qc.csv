@@ -1,0 +1,3 @@
+"marker","phase","participants_n","person_period_rows_n","period_2018_rows_n","period_2020_rows_n","state_N_rows_n","state_I_rows_n","state_D_rows_n","state_C_rows_n","state_M_rows_n","state_U_rows_n","visit_time_2018_observed_n","visit_time_2020_observed_n","baseline_covariate_missing_cells_n"
+"CHG-WC","formal",2377,4398,2377,2021,2054,452,117,2,1565,208,2279,1911,1030
+"CHG-CVAI","formal",2339,4330,2339,1991,2032,445,113,2,1538,200,2243,1887,1019

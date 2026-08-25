@@ -1,0 +1,18 @@
+component,version,role
+R,4.6.0,statistical runtime
+haven,2.5.5,Stata archive import
+data.table,1.18.4,data manipulation
+dplyr,1.2.1,data manipulation
+tidyr,1.3.2,data reshaping
+lme4,2.0.1,mixed-model support
+nlme,3.1.169,primary continuous mixed models
+clubSandwich,0.7.0,cluster-robust continuous-model inference
+nnet,7.3.20,multinomial models
+survival,3.8.6,modeling dependency
+mice,3.19.0,multiple imputation
+survey,4.5,weighting support
+splines,4.6.0,spline basis functions
+ggplot2,4.0.3,diagnostic graphics support
+broom,1.0.13,model-output tidying
+sandwich,3.1.2,cluster-robust covariance
+digest,0.6.39,SHA-256 and provenance checks

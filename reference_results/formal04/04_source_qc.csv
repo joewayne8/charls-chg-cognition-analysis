@@ -1,0 +1,3 @@
+"marker","phase","B4_source_n","clusters_n","complete_adjustment_participants_n","source_flag","exposure_standardization_center","exposure_standardization_scale","future_score_selection_used_to_define_source","existing_01_B4_n","reconciles_with_existing_01_B4"
+"CHG-WC","formal",2895,369,1708,"b_continuous_ipcw_source_eligible",453.842201066378,75.7874024224653,FALSE,2895,TRUE
+"CHG-CVAI","formal",2843,368,1673,"b_continuous_ipcw_source_eligible",520.739951714261,242.852825811864,FALSE,2843,TRUE
