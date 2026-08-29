@@ -107,6 +107,6 @@ The repository-level `.gitattributes` disables automatic text conversion so that
 
 This package is version 1.0.0 and is released under the [MIT License](LICENSE). Citation metadata are provided in [CITATION.cff](CITATION.cff).
 
-## External release steps still required
+## Repository and archival status
 
-No external repository or archive has been created. Before public release, upload only after rerunning `tools/verify_release.ps1`, create the `v1.0.0` repository release, archive that release in a DOI-backed repository, and add the final article citation/DOI when available.
+The public source repository is [joewayne8/charls-chg-cognition-analysis](https://github.com/joewayne8/charls-chg-cognition-analysis). Before DOI-backed archival, connect the repository to Zenodo, create the GitHub `v1.0.0` release, and verify the resulting Zenodo software record. Add the final article citation/DOI when available.
