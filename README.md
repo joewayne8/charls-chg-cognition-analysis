@@ -101,6 +101,8 @@ pwsh -File tools/verify_release.ps1
 
 The verifier checks the manifest and SHA-256 list, unexpected files, forbidden data/archive formats, local absolute paths, likely credentials, exact identifier-like CSV headers, 12-digit standalone fields in included aggregate artifacts, and the Formal05/Formal06 aggregate privacy flags. It does not prove that an authorized local CHARLS dataset is nonidentifying; raw data remain outside this package by design.
 
+The repository-level `.gitattributes` disables automatic text conversion so that Git checkouts and source archives preserve the byte-exact files recorded in `SHA256SUMS.txt`.
+
 ## Version and license
 
 This package is version 1.0.0 and is released under the [MIT License](LICENSE). Citation metadata are provided in [CITATION.cff](CITATION.cff).

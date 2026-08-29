@@ -12,5 +12,6 @@ The following checks were completed while assembling this package:
 - Formal05 data-free synthetic mode: all synthetic gates passed; no CHARLS data were read and no analysis outputs were written.
 - Formal06 data-free synthetic preflight: the retention helper self-test and all 102 classified adversarial tests passed; no CHARLS data were read.
 - Package verifier was rerun after adding the MIT license and version 1.0.0 citation metadata. Exact inventory/hash checks passed; forbidden data/archive and cache files, local paths, email addresses, likely embedded credentials, and aggregate identifier-field findings were all zero. Formal05 and Formal06 privacy-contract checks passed.
+- Repository byte preservation: `.gitattributes` disables automatic text conversion so checked-out files retain the exact bytes recorded by the release manifest and SHA-256 list.
 
 The full real-data pipeline was not rerun from this curated package because CHARLS source data are intentionally excluded and must be obtained separately by an authorized user. The selected aggregate reference results and frozen provenance records document the previously completed real-data runs.
