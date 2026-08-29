@@ -1,5 +1,7 @@
 # CHARLS CHG-WC/CHG-CVAI and cognitive outcomes: analysis code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22162967.svg)](https://doi.org/10.5281/zenodo.22162967)
+
 This is the privacy-safe analysis-code release for the manuscript **“Time-Weighted Composite Glycolipid-Adiposity Indices and Subsequent Cognitive Change and First-Detected Research-Defined Cognitive Impairment: A Longitudinal CHARLS Study.”** It contains the R analysis drivers, reusable functions, locked specifications, selected aggregate reference results, and provenance records needed to understand and reproduce the reported analyses.
 
 ## Privacy and data boundary
@@ -107,6 +109,10 @@ The repository-level `.gitattributes` disables automatic text conversion so that
 
 This package is version 1.0.0 and is released under the [MIT License](LICENSE). Citation metadata are provided in [CITATION.cff](CITATION.cff).
 
-## Repository and archival status
+## Citation and archival record
 
-The public source repository is [joewayne8/charls-chg-cognition-analysis](https://github.com/joewayne8/charls-chg-cognition-analysis). Before DOI-backed archival, connect the repository to Zenodo, create the GitHub `v1.0.0` release, and verify the resulting Zenodo software record. Add the final article citation/DOI when available.
+The public source repository is [joewayne8/charls-chg-cognition-analysis](https://github.com/joewayne8/charls-chg-cognition-analysis). The exact `v1.0.0` release is archived in Zenodo at [https://doi.org/10.5281/zenodo.22162967](https://doi.org/10.5281/zenodo.22162967). The concept DOI for all versions is [https://doi.org/10.5281/zenodo.22162966](https://doi.org/10.5281/zenodo.22162966).
+
+Suggested citation:
+
+Wei Z, Wu B, Wang Z. *Analysis code for time-weighted composite glycolipid-adiposity indices and cognitive outcomes in CHARLS*. Version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.22162967

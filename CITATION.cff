@@ -6,11 +6,15 @@ authors:
   - family-names: Wei
     given-names: Zhuowen
     orcid: "https://orcid.org/0009-0005-8551-862X"
+    affiliation: "Baoji City Hospital of Traditional Chinese Medicine"
   - family-names: Wu
     given-names: Bin
+    affiliation: "Peking University Third Hospital"
   - family-names: Wang
     given-names: Zhigao
+    affiliation: "People's Hospital of Xinjiang Uygur Autonomous Region"
 version: 1.0.0
 date-released: 2026-08-29
 repository-code: "https://github.com/joewayne8/charls-chg-cognition-analysis"
+doi: "10.5281/zenodo.22162967"
 license: MIT
